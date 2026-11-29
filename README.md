@@ -63,6 +63,7 @@ Interior layout and file export for Kindle ebook and print upload.
 - [Kindle Create](https://kindlepreneur.com/kindle-create/) - Amazon’s free tool for preparing manuscripts for Kindle ebook upload (overview and guide).
 - [Calibre](https://calibre-ebook.com/) - Open-source ebook manager and converter for previewing and checking EPUB files before upload.
 - [Book Page Count and KDP Spine Estimator](https://grades2018.github.io/book-page-count-estimator/) - Free browser calculator that turns a word count into an estimated page count, KDP spine width, and full cover wrap size. By this list's curator.
+- [KDP Print Cost and Royalty Calculator](https://grades2018.github.io/kdp-print-cost-calculator/) - Free browser calculator for paperback printing cost, royalty per sale, and minimum list price on every KDP marketplace, using the rates from KDP help pages. By this list's curator.
 
 ## Covers, Titles & Listing Assets
 
