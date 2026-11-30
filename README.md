@@ -45,7 +45,7 @@ Tools that help KDP authors pick niches, keywords, categories, and competitive c
 
 Line editing, style checks, and rewrite helpers before you upload to KDP.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Manuscript Rewrite for polishing, restructuring, expanding, or voice-shifting existing drafts while preserving what already works.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite for polishing, restructuring, expanding, or voice-shifting existing drafts while preserving what already works.
 - [ProWritingAid](https://prowritingaid.com/) - In-depth style and manuscript reports favored by fiction and nonfiction authors.
 - [AutoCrit](https://www.autocrit.com/) - Fiction-focused manuscript critique with genre-aware analysis options.
 - [Grammarly](https://www.grammarly.com/) - Grammar and clarity checking for drafts, blurbs, and author bios.
@@ -56,7 +56,7 @@ Line editing, style checks, and rewrite helpers before you upload to KDP.
 
 Interior layout and file export for Kindle ebook and print upload.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Reader/editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Reader/editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
 - ⭐ [Atticus](https://www.atticus.io/) - Cross-platform book formatter for ebook and print interiors popular with KDP indies.
 - [Vellum](https://vellum.pub/) - Mac book formatting software widely used for polished KDP ebook and print files.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio plus access to professional editors.
@@ -69,7 +69,7 @@ Interior layout and file export for Kindle ebook and print upload.
 
 Visual and copy tools for covers, titles, blurbs, and listing graphics.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Built-in cover and title engine for unique covers and high-converting title ideas matched to the manuscript.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#author-pack) - Built-in cover and title engine for unique covers and high-converting title ideas matched to the manuscript.
 - [Canva](https://www.canva.com/) - Design tool with AI image/text helpers for covers, ads, and A+ content graphics.
 - [BookBrush](https://bookbrush.com/) - Author-focused graphics studio for 3D covers, mockups, and promo images.
 - [Placeit](https://placeit.net/) - Mockup generator for showing a cover on phones, tablets, and printed books in ads.
