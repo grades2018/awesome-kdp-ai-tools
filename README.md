@@ -72,6 +72,7 @@ Visual and copy tools for covers, titles, blurbs, and listing graphics.
 - ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#author-pack) - Built-in cover and title engine for unique covers and high-converting title ideas matched to the manuscript.
 - [Canva](https://www.canva.com/) - Design tool with AI image/text helpers for covers, ads, and A+ content graphics.
 - [BookBrush](https://bookbrush.com/) - Author-focused graphics studio for 3D covers, mockups, and promo images.
+- [HookAlly](https://www.hookally.com/videos/book-quotes) - Turn a book excerpt into a short animated quote video for an author’s book launch or reader promotion.
 - [Placeit](https://placeit.net/) - Mockup generator for showing a cover on phones, tablets, and printed books in ads.
 - [CoverNice](https://covernice.com/) - KDP cover calculator and wrap builder: spine width, full wrap size and 300 dpi pixel dimensions from trim size, page count and paper stock, with print-ready PDF export.
 - [Reletter](https://aiedittextinimage.com/) - Correct existing title lettering in raster covers or promotional graphics, with a free watermarked preview.
