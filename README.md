@@ -108,6 +108,7 @@ General-purpose models authors use for blurbs, keyword brainstorming, and revisi
 - [Awesome Lead Magnet Ebooks](https://github.com/grades2018/awesome-lead-magnet-ebooks) - Drafting, designing, and delivering ebooks that grow an email list.
 - [Awesome AI Graded Readers](https://github.com/grades2018/awesome-ai-graded-readers) - Tools and resources for creating and reading graded readers for language learners.
 - [Awesome Markdown to Book](https://github.com/grades2018/awesome-markdown-to-book) - Tools for turning a Markdown manuscript into EPUB, print PDF, or a web book.
+- [Awesome Book Trailer Tools](https://github.com/grades2018/awesome-book-trailer-tools) - Tools for book trailers, BookTok and Reels clips, and short promo videos for authors.
 
 ## Contributing
 
