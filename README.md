@@ -59,6 +59,7 @@ Interior layout and file export for Kindle ebook and print upload.
 - ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Reader/editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
 - ⭐ [Atticus](https://www.atticus.io/) - Cross-platform book formatter for ebook and print interiors popular with KDP indies.
 - [Vellum](https://vellum.pub/) - Mac book formatting software widely used for polished KDP ebook and print files.
+- [BookTemplatesPro](https://www.booktemplatespro.com/) - LaTeX interior and cover templates for KDP trade nonfiction, with editable source files and setup instructions for typesetting a manuscript with an AI coding assistant. Paid, from $29 per design.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio plus access to professional editors.
 - [Kindle Create](https://kindlepreneur.com/kindle-create/) - Amazon’s free tool for preparing manuscripts for Kindle ebook upload (overview and guide).
 - [Calibre](https://calibre-ebook.com/) - Open-source ebook manager and converter for previewing and checking EPUB files before upload.
