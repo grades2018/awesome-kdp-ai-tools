@@ -79,6 +79,7 @@ Visual and copy tools for covers, titles, blurbs, and listing graphics.
 - [Placeit](https://placeit.net/) - Mockup generator for showing a cover on phones, tablets, and printed books in ads.
 - [CoverNice](https://covernice.com/) - KDP cover calculator and wrap builder: spine width, full wrap size and 300 dpi pixel dimensions from trim size, page count and paper stock, with print-ready PDF export.
 - [Reletter](https://aiedittextinimage.com/) - Correct existing title lettering in raster covers or promotional graphics, with a free watermarked preview.
+- [KDP Metadata Checker](https://grades2018.github.io/kdp-metadata-checker/) - Free browser tool and CLI that checks a title, subtitle, 7 keyword boxes, and HTML description against KDP's published metadata rules before upload. By this list's curator.
 
 ## Distribution & Reader Delivery
 
