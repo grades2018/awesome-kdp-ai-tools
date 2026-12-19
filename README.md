@@ -100,6 +100,7 @@ General-purpose models authors use for blurbs, keyword brainstorming, and revisi
 - [Claude](https://www.anthropic.com/claude) - Long-context AI assistant strong at chapter feedback, blurbs, and rewriting.
 - [ChatGPT](https://openai.com/chatgpt/overview) - General AI chatbot for brainstorming titles, keywords, and scene variants.
 - [Google Gemini](https://gemini.google.com/) - Multimodal assistant for research, outlines, and drafting support.
+- [Orkas](https://orkas.ai/?source=gh_kdpaitools) - Open-source desktop workspace that helps authors turn a chapter brief and source notes into an outline or a draft revision plan using a model provider they choose.
 
 ## Related Lists
 
