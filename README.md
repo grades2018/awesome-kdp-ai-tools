@@ -68,6 +68,7 @@ Interior layout and file export for Kindle ebook and print upload.
 - [KDP Print Cost and Royalty Calculator](https://grades2018.github.io/kdp-print-cost-calculator/) - Free browser calculator for paperback printing cost, royalty per sale, and minimum list price on every KDP marketplace, using the rates from KDP help pages. By this list's curator.
 - [PDF Bound Interior Bleed Preflight](https://kit.chcbz.net/tools/pdf-bound-interior-bleed-preflight/) - Checks alternating inside and outside bleed in book interior PDFs exported as single pages, locally in the browser.
 - [KDP Readiness Check](https://publishing.co.uk/audit/kdp-readiness/) - Free check of a print PDF or Word file against KDP's margin table on every page, plus font, image-resolution and page-count checks; the report is emailed.
+- [KDPbook.si](https://kdpbook.si/) - Coloring book maker and book creator for KDP: upload page images, pick a template, and download a marked PDF proof for free; AI illustrations and print files are paid.
 
 ## Covers, Titles & Listing Assets
 
