@@ -25,6 +25,7 @@ End-to-end or drafting-focused tools authors use to plan, write, and prepare boo
 - [AI eBook Pro](https://aiebookpro.com/) - One-sentence idea to full non-fiction eBook with outline, chapters, cover, and PDF, EPUB, and DOCX export.
 - [Bookwiz](https://bookwiz.io/) - AI book writer aimed at KDP-ready EPUB, print PDF, cover, and listing assets.
 - [Book2Pub](https://book2pub.com/) - One-sentence book description to planned, written, illustrated pages, with KDP-ready paperback interior and full-wrap cover PDFs.
+- [Build Book](https://buildbook.press/) - Creates Amazon KDP colouring, puzzle, activity and picture books with KDP-sized covers, print checks and PDF/EPUB export, also from ChatGPT and Claude via a hosted MCP server.
 - [CoAuthor](https://coauthor.ai/) - Research-to-publish workflow with competitor insights, drafting agents, cover, and multi-platform export including KDP.
 - [Chaptrly](https://chaptrly.com/) - AI book production pipeline with reviews and KDP-spec DOCX exports for ebook, paperback, and hardcover.
 - [KDP Builder](https://kdpbuilder.com/) - Guided studio for manuscript, interior, cover, metadata, and upload-ready packages for KDP and beyond.
