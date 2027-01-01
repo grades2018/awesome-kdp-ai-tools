@@ -29,6 +29,7 @@ End-to-end or drafting-focused tools authors use to plan, write, and prepare boo
 - [CoAuthor](https://coauthor.ai/) - Research-to-publish workflow with competitor insights, drafting agents, cover, and multi-platform export including KDP.
 - [Chaptrly](https://chaptrly.com/) - AI book production pipeline with reviews and KDP-spec DOCX exports for ebook, paperback, and hardcover.
 - [KDP Builder](https://kdpbuilder.com/) - Guided studio for manuscript, interior, cover, metadata, and upload-ready packages for KDP and beyond.
+- [KDPanda](https://kdpanda.com/) - Turns one idea into a finished KDP book, from novels and picture books to coloring and puzzle books, with print-ready interior and cover PDFs and listing text.
 - [Squibler](https://www.squibler.io/) - Book writing platform with AI drafting, outlines, and manuscript organization.
 - [Inkfluence AI](https://inkfluenceai.com/) - AI book creation with formatting and audiobook options aimed at self-publishers.
 - [AIWriteBook](https://aiwritebook.com/) - AI book generator with KDP-oriented exports and narration options.
