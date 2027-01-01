@@ -91,6 +91,7 @@ Helpers for wide distribution and ARC / reader-magnet delivery around a KDP laun
 
 - [Draft2Digital](https://www.draft2digital.com/) - Wide distribution aggregator many KDP authors use alongside Amazon.
 - [BookFunnel](https://www.bookfunnel.com/) - Delivery and promotion platform for ARCs, reader magnets, and direct downloads.
+- [GetBookReviews](https://getbookreviews.org/) - Free ARC listing for authors; readers claim a free copy with no obligation to review or to give a particular rating.
 - [StoryOrigin](https://storyoriginapp.com/) - Reader magnet delivery, newsletter swaps, and group promos for growing a mailing list around a launch.
 - [Amazon KDP](https://kdp.amazon.com/) - Amazon’s official Kindle Direct Publishing dashboard for ebook and print uploads.
 - [Lulu](https://www.lulu.com/) - Print-on-demand and retail distribution, often used for hardcovers and direct sales alongside KDP.
