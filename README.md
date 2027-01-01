@@ -23,6 +23,7 @@ End-to-end or drafting-focused tools authors use to plan, write, and prepare boo
 - ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - End-to-end book workspace: plan and draft full manuscripts, Manuscript Rewrite in the author’s voice, series story bible, cover + title engine, and export to EPUB, Word, and Markdown.
 - ⭐ [Sudowrite](https://www.sudowrite.com/) - AI fiction suite with expand, describe, and rewrite tools popular with novelists before KDP formatting.
 - [AI eBook Pro](https://aiebookpro.com/) - One-sentence idea to full non-fiction eBook with outline, chapters, cover, and PDF, EPUB, and DOCX export.
+- [Bookpressly](https://bookpressly.com/) - One-sentence idea or your own text to a written, illustrated and laid-out book, with print interior PDF, full-wrap cover, Kindle file, and listing text for KDP.
 - [Bookwiz](https://bookwiz.io/) - AI book writer aimed at KDP-ready EPUB, print PDF, cover, and listing assets.
 - [Book2Pub](https://book2pub.com/) - One-sentence book description to planned, written, illustrated pages, with KDP-ready paperback interior and full-wrap cover PDFs.
 - [CoAuthor](https://coauthor.ai/) - Research-to-publish workflow with competitor insights, drafting agents, cover, and multi-platform export including KDP.
