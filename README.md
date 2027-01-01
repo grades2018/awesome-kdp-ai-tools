@@ -33,6 +33,7 @@ End-to-end or drafting-focused tools authors use to plan, write, and prepare boo
 - [AIWriteBook](https://aiwritebook.com/) - AI book generator with KDP-oriented exports and narration options.
 - [kdpbook.io](https://kdpbook.io/) - Chat-based book studio that produces a KDP print PDF, cover, Kindle eBook, and listing copy.
 - [NovelCrafter](https://www.novelcrafter.com/) - Novel planning and prose workspace with AI assist and strong series/codex support.
+- [PagesDrawn](https://pagesdrawn.com/) - No-subscription Amazon KDP coloring book and children's storybook maker with locked mascots and 300 DPI interior and full-wrap cover PDFs.
 
 ## Keyword, Category & Market Research
 
